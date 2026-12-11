@@ -1,0 +1,167 @@
+{
+  "boshqaruv": {
+    "code": "b",
+    "title": "Siz yoʻq kuni ham ishlaydigan kompaniya — VERDA akademiya",
+    "kicker": "Rahbarlar uchun bepul video dars",
+    "h1": "Siz <em>3 kun</em> telefonni koʻtarmasangiz, kompaniyangiz <em>toʻxtab qoladimi?</em>",
+    "sub": "Toʻsatdan kasal boʻlib qolasiz. Toʻy, safar yoki hajga ketasiz. Bir haftadan keyin qaytsangiz — toʻlovlar kechikkan, mijozlar ketgan, oʻrinbosar esa «men qaror qilolmayman» degan.",
+    "painsTitle": "Tanish holatmi?",
+    "pains": [
+      "Har bir masala <b>sizning javobingizni kutadi</b>",
+      "Taʼtilda ham <b>kuniga 30 ta qoʻngʻiroq</b> qabul qilasiz",
+      "Oʻrinbosar bor, lekin <b>qaror qabul qilmaydi</b>",
+      "Toʻlov va xaridlar <b>faqat sizning imzongiz</b> bilan oʻtadi"
+    ],
+    "cause": "Sababi xodimda emas: <b>kim nimani hal qilishi hech qayerda yozilmagan.</b> Hamma qaror faqat sizning boshingizda.",
+    "costTitle": "Bu sizga qanchaga tushyapti?",
+    "costs": [
+      { "n": "0", "t": "kun — siz biznesdan toʻliq uzila oladigan muddat" },
+      { "n": "100%", "t": "qarorlar bitta odamga bogʻliq — bu kompaniya emas, xavf" },
+      { "n": "1 ta", "t": "kutilmagan kasallik bir oylik savdoni toʻxtatishi mumkin" }
+    ],
+    "videoTitle": "Kompaniyani favqulodda 4 bosqichda boshqarish",
+    "videoLen": "Bepul video dars",
+    "learn": [
+      "Qaysi qarorni oʻzingizda qoldirib, qaysisini <b>bugunoq topshirish</b> kerak",
+      "Siz bor, safarda, kasal va umuman yoʻq boʻlgan <b>4 holat uchun tayyor tartib</b>",
+      "Oʻrinbosar «men qaror qilolmayman» demasligi uchun <b>vakolatlar jadvali</b>",
+      "1–2 kunda joriy qilinadigan <b>real ishlayotgan qoʻllanma</b> namunasi"
+    ],
+    "proofTitle": "Ular ham shunday edi. <em>Endi tizim ishlaydi</em>",
+    "finalH": "Kompaniyangiz faqat <em>siz borligingizga</em> bogʻliq boʻlib qolmasin",
+    "cta": "Bepul videoni koʻrish",
+    "image": "/qoidalar-kitob-v.webp"
+  },
+  "qoidalar": {
+    "code": "q",
+    "title": "Kompaniya ichki qonun-qoidalari — VERDA akademiya",
+    "kicker": "Rahbarlar uchun bepul video dars",
+    "h1": "Bir gapni xodimlarga <em>har kuni qayta-qayta</em> aytishdan charchadingizmi?",
+    "sub": "Kechikish, hisobot, nizo, kiyinish — hammasini ogʻzaki tushuntirasiz. Ertasi kuni yana boshidan. Jarima ham, baqirish ham uzoqqa bormaydi.",
+    "painsTitle": "Agar sizda:",
+    "pains": [
+      "Xodimlar kechikadi — <b>na gap, na jarima</b> taʼsir qiladi",
+      "Hisobotni <b>oʻzingiz soʻrab yurasiz</b>",
+      "Har bir nizo <b>sizning stolingizga</b> keladi",
+      "Qoidalar faqat ogʻzaki — <b>hech qayerda yozilmagan</b>"
+    ],
+    "cause": "Sababi bitta: <b>kompaniyada yozilgan qoida yoʻq.</b> Yozilmagan qoida — har kim oʻzicha tushunadigan qoida.",
+    "costTitle": "Yozilmagan qoida qancha vaqtingizni yeydi?",
+    "costs": [
+      { "n": "1–2 soat", "t": "har kuni bir xil gaplarni takrorlashga ketadi" },
+      { "n": "~40 soat", "t": "oyiga — bu bir haftalik toʻliq ish vaqtingiz" },
+      { "n": "30 bob", "t": "VERDA qoidalar kitobida — hammasi yozilgan, tayyor" }
+    ],
+    "videoTitle": "Qoidani bir marta yozing — xodim unga qarab ishlaydi",
+    "videoLen": "Bepul video dars",
+    "learn": [
+      "Kompaniyaning <b>6 ta asosiy qoidasi</b>: kechikish, hisobot, nizo, kiyinish, safar, mehmon",
+      "Qoidani xodim <b>qarshilik qilmasdan</b> qabul qilishi uchun qanday joriy qilish",
+      "Jarima emas — <b>yaxshi ishlaganga bonus va oʻsish</b> qoidasi",
+      "Korxona daftarlari va vazifa topshirish <b>blankalari</b> namunasi"
+    ],
+    "proofTitle": "Ular ham shunday edi. <em>Endi qoida ishlaydi</em>",
+    "finalH": "Kompaniyani har kuni gap bilan emas, <em>yozilgan qoida</em> bilan boshqaring",
+    "cta": "Bepul videoni koʻrish",
+    "image": "/qoidalar-kitob-v.webp"
+  },
+  "xodimlar": {
+    "code": "x",
+    "title": "Xodimlar siz qaramasangiz ham ishlashi uchun — VERDA akademiya",
+    "kicker": "Rahbarlar uchun bepul video dars",
+    "h1": "Xodimlaringiz faqat <em>siz qarab turganingizda</em> ishlaydimi?",
+    "sub": "Ofisga kirsangiz hamma band. Chiqib ketsangiz — telefon, choy, «ertaga qilaman». Vazifa berasiz, bir haftadan keyin bilasiz: qilinmagan.",
+    "painsTitle": "Tanish holatmi?",
+    "pains": [
+      "Bergan vazifangiz <b>«esimdan chiqibdi»</b> bilan tugaydi",
+      "Kim nima qilayotganini <b>faqat soʻrab bilasiz</b>",
+      "Yaxshi ishlagan ham, yomon ishlagan ham <b>bir xil maosh oladi</b>",
+      "Xato boʻlsa — <b>aybdor yoʻq</b>, hamma bir-birini koʻrsatadi"
+    ],
+    "cause": "Muammo xodimda emas: <b>vazifa, muddat va javobgarlik yozma belgilanmagan.</b> Nazorat sizning koʻzingizga bogʻlangan.",
+    "costTitle": "Nazoratsiz ish nimaga olib keladi?",
+    "costs": [
+      { "n": "3–4", "t": "marta bir vazifani eslatasiz, keyin oʻzingiz qilasiz" },
+      { "n": "0", "t": "yozma hisobot — demak qaror sezgi bilan qabul qilinadi" },
+      { "n": "1 ta", "t": "vazifa topshirish blankasi bu muammoni yopadi" }
+    ],
+    "videoTitle": "Xodimni nazoratsiz ishlatadigan 3 ta vosita",
+    "videoLen": "Bepul video dars",
+    "learn": [
+      "Vazifani shunday berish kerakki — <b>«esimdan chiqdi» deyish imkoni qolmasin</b>",
+      "Har kuni soʻramasdan <b>oʻzi keladigan hisobot</b> tartibi",
+      "Kim qancha yaxshi ishlasa — <b>shuncha koʻp oladigan</b> ragʻbat qoidasi",
+      "VERDA qoʻllanmasidagi <b>tayyor blanka va daftarlar</b> namunasi"
+    ],
+    "proofTitle": "Ular ham shunday edi. <em>Endi jamoa oʻzi ishlaydi</em>",
+    "finalH": "Xodim sizdan qoʻrqib emas, <em>qoidaga qarab</em> ishlasin",
+    "cta": "Bepul videoni koʻrish",
+    "image": "/qoidalar-kitob-v.webp"
+  },
+  "vaqt": {
+    "code": "v",
+    "title": "Rahbar vaqtini qaytarish — VERDA akademiya",
+    "kicker": "Rahbarlar uchun bepul video dars",
+    "h1": "Kuniga <em>12 soat</em> ishlaysiz — lekin biznes <em>oʻsmayapti?</em>",
+    "sub": "Ertalabdan kechgacha «oʻt oʻchirasiz»: xodim savoli, mijoz shikoyati, taʼminotchi, toʻlov. Kun tugaydi — biznesni oʻstirish uchun bir soat ham qolmaydi.",
+    "painsTitle": "Bir kuningiz shunday oʻtadimi?",
+    "pains": [
+      "Kuniga <b>50+ ta mayda savol</b> sizgacha yetib keladi",
+      "Strategiya va yangi mijozga <b>vaqt qolmaydi</b>",
+      "Oilangiz bilan ham <b>telefon qoʻlingizda</b>",
+      "Dam olish — <b>yil boʻyi «keyinroq»</b>"
+    ],
+    "cause": "Sababi: <b>siz direktor emas, kompaniyaning eng band xodimisiz.</b> Chunki qaror qabul qilish tartibi yozilmagan.",
+    "costTitle": "Rahbar vaqti qayerga ketyapti?",
+    "costs": [
+      { "n": "70%", "t": "vaqt xodim hal qila oladigan ishlarga sarflanadi (taxminiy)" },
+      { "n": "2–3 soat", "t": "kuniga qaytarib olish mumkin — faqat tartib kerak" },
+      { "n": "1–2 kun", "t": "VERDA qoʻllanmasini joriy qilish muddati" }
+    ],
+    "videoTitle": "Rahbarning vaqtini qaytaradigan tizim",
+    "videoLen": "Bepul video dars",
+    "learn": [
+      "Qaysi savollar sizgacha <b>umuman yetib kelmasligi</b> kerak",
+      "Qarorlarni xodimlarga <b>xavfsiz topshirish</b> jadvali",
+      "Siz yoʻq kunlarda ham ish yuradigan <b>4 bosqichli tartib</b>",
+      "Bir haftada <b>kuniga 2–3 soat</b> boʻshatadigan birinchi qadamlar"
+    ],
+    "proofTitle": "Ular ham shunday edi. <em>Endi vaqt bor</em>",
+    "finalH": "Biznes uchun ishlashni bas qiling — <em>biznes siz uchun ishlasin</em>",
+    "cta": "Bepul videoni koʻrish",
+    "image": "/qoidalar-kitob-v.webp"
+  },
+  "bonus": {
+    "code": "m",
+    "title": "Yaxshi xodimni ushlab qolish — VERDA akademiya",
+    "kicker": "Rahbarlar uchun bepul video dars",
+    "h1": "Eng yaxshi xodimlaringiz <em>ketib qolyapti</em>, oʻrtachalari esa <em>qolyapti?</em>",
+    "sub": "Yaxshi ishlagan ham, oʻrtacha ishlagan ham bir xil maosh oladi. Kuchli xodim buni koʻradi — va bir kuni raqobatchiga ketadi.",
+    "painsTitle": "Kompaniyangizda shundaymi?",
+    "pains": [
+      "Bonus <b>kayfiyatga qarab</b> beriladi",
+      "Xodim <b>qanday qilib oʻsishini</b> bilmaydi",
+      "Jarima bor — lekin <b>natija yoʻq</b>",
+      "Yangi xodim kelsa — <b>hammasi boshidan</b> tushuntiriladi"
+    ],
+    "cause": "Sababi: <b>ragʻbat va oʻsish qoidasi oldindan yozilmagan.</b> Xodim nima uchun harakat qilishini bilmaydi.",
+    "costTitle": "Bitta kuchli xodimni yoʻqotish narxi",
+    "costs": [
+      { "n": "2–3 oy", "t": "yangi xodimni topish va oʻrgatishga ketadi" },
+      { "n": "0", "t": "yozilgan oʻsish yoʻli — demak kuchlilar ketadi" },
+      { "n": "30 bob", "t": "VERDA qoidalarida ragʻbat va lavozim oʻsishi yozilgan" }
+    ],
+    "videoTitle": "Jarimasiz tartib: xodim oʻzi intiladigan qoida",
+    "videoLen": "Bepul video dars",
+    "learn": [
+      "Kim qancha yaxshi ishlasa — <b>qanday bonus olishi</b> oldindan yoziladi",
+      "Xodimning <b>lavozimda oʻsish yoʻli</b> qanday belgilanadi",
+      "Jarima oʻrniga <b>ishlaydigan intizom</b> qoidalari",
+      "Yangi xodimni <b>1 haftada</b> ishga tushiradigan tartib"
+    ],
+    "proofTitle": "Ular ham shunday edi. <em>Endi kuchlilar qolyapti</em>",
+    "finalH": "Kuchli xodim <em>sizda qolsin</em>, raqobatchiga emas",
+    "cta": "Bepul videoni koʻrish",
+    "image": "/qoidalar-kitob-v.webp"
+  }
+}

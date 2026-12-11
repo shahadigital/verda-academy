@@ -1,0 +1,21 @@
+{
+  "name": "verda-funnel",
+  "version": "1.0.0",
+  "description": "VERDA 5-offer landing + Telegram bot + Meta CAPI",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --no-warnings server.js",
+    "preview": "node scripts/build-preview.js"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.2.2",
+    "@vercel/functions": "^4.0.0",
+    "compression": "^1.8.2",
+    "dotenv": "^18.0.10",
+    "express": "^4.22.3"
+  },
+  "engines": {
+    "node": "22.x"
+  },
+  "private": true
+}
